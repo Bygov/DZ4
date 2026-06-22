@@ -31,7 +31,7 @@ const box = document.querySelector("#box");
 const x = document.querySelector("#x");
 const y = document.querySelector("#y");
 
-box.addEventListener("mousemove", (event) => {
+box.addEventListener("mousemove", () => {
     x.innerText = event.offsetX;
     y.innerText = event.offsetY;
 });
